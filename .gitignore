@@ -1,0 +1,86 @@
+# =============================
+# Visual Studio and IDE files
+# =============================
+.vs/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcodeproj
+*.xcworkspace
+
+# =============================
+# Compiled Object and Binary files
+# =============================
+*.slo
+*.lo
+*.o
+*.obj
+*.gch
+*.pch
+*.so
+*.dylib
+*.dll
+*.mod
+*.lai
+*.la
+*.a
+*.lib
+*.exe
+*.out
+*.app
+*.ipa
+
+# =============================
+# Precompiled Assets (source art)
+# =============================
+SourceArt/**/*.png
+SourceArt/**/*.tga
+
+# =============================
+# Unreal Engine Build Artifacts
+# =============================
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.log
+*_BuiltData.uasset
+
+# =============================
+# Plugin Artifacts
+# =============================
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# =============================
+# Exceptions (Let some files in)
+# =============================
+
+# Keep PakBlacklist*.txt files in Build
+!Build/*/PakBlacklist*.txt
+
+# Keep .ico files (like game icon)
+!Build/**/*.ico
+
+# =============================
+# OS Metadata Files
+# =============================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+Icon?
+
+# =============================
+# Other
+# =============================
+*.tmp
+*.bak
+*.swp
+*.rej
+*.swo
